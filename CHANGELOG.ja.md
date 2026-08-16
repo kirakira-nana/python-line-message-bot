@@ -7,3 +7,4 @@
 - 整備 4: Note Python 3.10 requirement.
 - 整備 5: Document reply token usage.
 - 整備 6: Clarify Flex Message JSON loading.
+- 整備 7: Note v3 module migration path.
