@@ -34,3 +34,4 @@
 - 整備 31: Document webhook handling notes in Japanese.
 - 整備 32: Clarify Messaging API setup in changelog.
 - 整備 33: Record example bot usage notes.
+- 整備 34: Note Python 3.10 requirement.
