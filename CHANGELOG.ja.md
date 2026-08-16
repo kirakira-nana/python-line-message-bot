@@ -50,3 +50,4 @@
 - 整備 47: Note v3 module migration path.
 - 整備 48: Document signature verification.
 - 整備 49: Clarify rich menu sample usage.
+- 整備 50: Record FastAPI echo example notes.
