@@ -9,3 +9,4 @@
 - 整備 6: Clarify Flex Message JSON loading.
 - 整備 7: Note v3 module migration path.
 - 整備 8: Document signature verification.
+- 整備 9: Clarify rich menu sample usage.
