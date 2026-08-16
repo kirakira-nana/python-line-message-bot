@@ -99,3 +99,4 @@
 - 整備 96: Clarify Flex Message JSON loading.
 - 整備 97: Note v3 module migration path.
 - 整備 98: Document signature verification.
+- 整備 99: Clarify rich menu sample usage.
