@@ -54,3 +54,4 @@
 - 整備 51: Document webhook handling notes in Japanese.
 - 整備 52: Clarify Messaging API setup in changelog.
 - 整備 53: Record example bot usage notes.
+- 整備 54: Note Python 3.10 requirement.
