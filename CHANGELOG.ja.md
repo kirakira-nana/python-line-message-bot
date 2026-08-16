@@ -5,3 +5,4 @@
 - 整備 2: Clarify Messaging API setup in changelog.
 - 整備 3: Record example bot usage notes.
 - 整備 4: Note Python 3.10 requirement.
+- 整備 5: Document reply token usage.
