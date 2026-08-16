@@ -94,3 +94,4 @@
 - 整備 91: Document webhook handling notes in Japanese.
 - 整備 92: Clarify Messaging API setup in changelog.
 - 整備 93: Record example bot usage notes.
+- 整備 94: Note Python 3.10 requirement.
