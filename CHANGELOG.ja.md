@@ -80,3 +80,4 @@
 - 整備 77: Note v3 module migration path.
 - 整備 78: Document signature verification.
 - 整備 79: Clarify rich menu sample usage.
+- 整備 80: Record FastAPI echo example notes.
