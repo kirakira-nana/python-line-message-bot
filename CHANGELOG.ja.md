@@ -63,3 +63,4 @@
 - 整備 60: Record FastAPI echo example notes.
 - 整備 61: Document webhook handling notes in Japanese.
 - 整備 62: Clarify Messaging API setup in changelog.
+- 整備 63: Record example bot usage notes.
