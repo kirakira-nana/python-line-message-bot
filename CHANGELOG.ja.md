@@ -88,3 +88,4 @@
 - 整備 85: Document reply token usage.
 - 整備 86: Clarify Flex Message JSON loading.
 - 整備 87: Note v3 module migration path.
+- 整備 88: Document signature verification.
