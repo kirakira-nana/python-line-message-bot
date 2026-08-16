@@ -46,3 +46,4 @@
 - 整備 43: Record example bot usage notes.
 - 整備 44: Note Python 3.10 requirement.
 - 整備 45: Document reply token usage.
+- 整備 46: Clarify Flex Message JSON loading.
