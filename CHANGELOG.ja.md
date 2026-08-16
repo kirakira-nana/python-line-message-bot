@@ -100,3 +100,4 @@
 - 整備 97: Note v3 module migration path.
 - 整備 98: Document signature verification.
 - 整備 99: Clarify rich menu sample usage.
+- 整備 100: Record FastAPI echo example notes.
