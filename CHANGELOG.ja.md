@@ -4,3 +4,4 @@
 - 整備 1: Document webhook handling notes in Japanese.
 - 整備 2: Clarify Messaging API setup in changelog.
 - 整備 3: Record example bot usage notes.
+- 整備 4: Note Python 3.10 requirement.
