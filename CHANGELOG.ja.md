@@ -83,3 +83,4 @@
 - 整備 80: Record FastAPI echo example notes.
 - 整備 81: Document webhook handling notes in Japanese.
 - 整備 82: Clarify Messaging API setup in changelog.
+- 整備 83: Record example bot usage notes.
