@@ -73,3 +73,4 @@
 - 整備 70: Record FastAPI echo example notes.
 - 整備 71: Document webhook handling notes in Japanese.
 - 整備 72: Clarify Messaging API setup in changelog.
+- 整備 73: Record example bot usage notes.
