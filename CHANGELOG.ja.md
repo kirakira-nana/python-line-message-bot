@@ -40,3 +40,4 @@
 - 整備 37: Note v3 module migration path.
 - 整備 38: Document signature verification.
 - 整備 39: Clarify rich menu sample usage.
+- 整備 40: Record FastAPI echo example notes.
