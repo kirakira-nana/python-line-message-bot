@@ -79,3 +79,4 @@
 - 整備 76: Clarify Flex Message JSON loading.
 - 整備 77: Note v3 module migration path.
 - 整備 78: Document signature verification.
+- 整備 79: Clarify rich menu sample usage.
