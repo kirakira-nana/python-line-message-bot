@@ -38,3 +38,4 @@
 - 整備 35: Document reply token usage.
 - 整備 36: Clarify Flex Message JSON loading.
 - 整備 37: Note v3 module migration path.
+- 整備 38: Document signature verification.
