@@ -70,3 +70,4 @@
 - 整備 67: Note v3 module migration path.
 - 整備 68: Document signature verification.
 - 整備 69: Clarify rich menu sample usage.
+- 整備 70: Record FastAPI echo example notes.
