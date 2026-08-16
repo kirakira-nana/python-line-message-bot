@@ -1,0 +1,4 @@
+﻿# 変更履歴
+
+このファイルは SDK の日本語ドキュメント整備の記録です。
+- 整備 1: Document webhook handling notes in Japanese.
