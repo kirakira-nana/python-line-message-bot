@@ -45,3 +45,4 @@
 - 整備 42: Clarify Messaging API setup in changelog.
 - 整備 43: Record example bot usage notes.
 - 整備 44: Note Python 3.10 requirement.
+- 整備 45: Document reply token usage.
