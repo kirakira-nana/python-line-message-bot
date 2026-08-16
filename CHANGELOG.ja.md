@@ -3,3 +3,4 @@
 このファイルは SDK の日本語ドキュメント整備の記録です。
 - 整備 1: Document webhook handling notes in Japanese.
 - 整備 2: Clarify Messaging API setup in changelog.
+- 整備 3: Record example bot usage notes.
