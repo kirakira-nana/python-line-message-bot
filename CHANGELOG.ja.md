@@ -58,3 +58,4 @@
 - 整備 55: Document reply token usage.
 - 整備 56: Clarify Flex Message JSON loading.
 - 整備 57: Note v3 module migration path.
+- 整備 58: Document signature verification.
