@@ -22,3 +22,4 @@
 - 整備 19: Clarify rich menu sample usage.
 - 整備 20: Record FastAPI echo example notes.
 - 整備 21: Document webhook handling notes in Japanese.
+- 整備 22: Clarify Messaging API setup in changelog.
