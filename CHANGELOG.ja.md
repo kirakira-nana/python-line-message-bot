@@ -85,3 +85,4 @@
 - 整備 82: Clarify Messaging API setup in changelog.
 - 整備 83: Record example bot usage notes.
 - 整備 84: Note Python 3.10 requirement.
+- 整備 85: Document reply token usage.
