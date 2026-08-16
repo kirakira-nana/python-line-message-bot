@@ -55,3 +55,4 @@
 - 整備 52: Clarify Messaging API setup in changelog.
 - 整備 53: Record example bot usage notes.
 - 整備 54: Note Python 3.10 requirement.
+- 整備 55: Document reply token usage.
