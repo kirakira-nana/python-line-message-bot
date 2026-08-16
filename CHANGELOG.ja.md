@@ -19,3 +19,4 @@
 - 整備 16: Clarify Flex Message JSON loading.
 - 整備 17: Note v3 module migration path.
 - 整備 18: Document signature verification.
+- 整備 19: Clarify rich menu sample usage.
