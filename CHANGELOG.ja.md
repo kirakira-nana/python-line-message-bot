@@ -75,3 +75,4 @@
 - 整備 72: Clarify Messaging API setup in changelog.
 - 整備 73: Record example bot usage notes.
 - 整備 74: Note Python 3.10 requirement.
+- 整備 75: Document reply token usage.
