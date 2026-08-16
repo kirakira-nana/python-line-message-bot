@@ -90,3 +90,4 @@
 - 整備 87: Note v3 module migration path.
 - 整備 88: Document signature verification.
 - 整備 89: Clarify rich menu sample usage.
+- 整備 90: Record FastAPI echo example notes.
