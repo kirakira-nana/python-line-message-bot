@@ -52,3 +52,4 @@
 - 整備 49: Clarify rich menu sample usage.
 - 整備 50: Record FastAPI echo example notes.
 - 整備 51: Document webhook handling notes in Japanese.
+- 整備 52: Clarify Messaging API setup in changelog.
