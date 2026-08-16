@@ -12,3 +12,4 @@
 - 整備 9: Clarify rich menu sample usage.
 - 整備 10: Record FastAPI echo example notes.
 - 整備 11: Document webhook handling notes in Japanese.
+- 整備 12: Clarify Messaging API setup in changelog.
